@@ -24,4 +24,4 @@ The Urdu texts and the English translations are not included, because many are s
 ## Limitations
 Only 8 couplets (6 with both rhymed and literal versions), so this is a pattern and not a proven result. The model is probably weaker on Urdu than on English. I chose the rhymed/literal labels myself.
 
-Built by Muhammad Saleh, November 2026 .
+Built by Saleh, November 2026 .
