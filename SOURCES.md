@@ -1,11 +1,11 @@
-# Sources (check each link, record translator names where the page gives them)
+# Sources 
 | Couplet | Version file | Source | Notes |
 |---|---|---|---|
 | iqbal_tu_shaheen_hai (Bal-e-Jibril) | iqbalurdu_blog | iqbalurdu.blogspot.com, Bal-e-Jibril-060 | translator name not given in my copy |
 | | verse_and_variable | pravinkumar-ghodake.github.io/verse-variable | |
 | | medium_urdu_day | medium.com/be-open, Celebrating Urdu Day | one-sentence paraphrase |
 | iqbal_maana_ke_teri_deed | rekhta | rekhta.org | attribution to Iqbal unverified |
-| | urdu_poetry_corner | Urdu Poetry Corner | verify verbatim |
+| | urdu_poetry_corner | Urdu Poetry Corner | 
 | ghalib_hazaaron_khwahishen | rekhta | rekhta.org ghazal page | rhymed |
 | | urduwallahs | urduwallahs.com/2014/06/08/a-thousand-desires | |
 | ghalib_baazeecha_e_atfaal | rekhta | rekhta.org ghazal page | rhymed |
