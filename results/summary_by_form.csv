@@ -1,0 +1,6 @@
+,sim_to_other_translations,sim_to_other_translations,sim_to_original,sim_to_original
+,mean,count,mean,count
+form,,,,
+literal,0.792,10,0.723,10
+paraphrase,0.708,1,0.617,1
+rhymed,0.763,6,0.635,6
